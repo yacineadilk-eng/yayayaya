@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apartment F2 in Prime Location - Ouedkniss</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        :root {
+            --accent: #f59e0b;
+            --primary: #1f2937;
+        }
+        .text-accent { color: var(--accent); }
+        .bg-accent { background-color: var(--accent); }
+        .border-border { border-color: #e5e7eb; }
+        .bg-muted { background-color: #f3f4f6; }
+        .text-muted-foreground { color: #6b7280; }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="sticky top-0 z-50 bg-white border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 py-3">
+            <div class="flex items-center justify-between gap-4">
+                <div class="flex items-center gap-3">
+                    <button class="text-gray-900 hover:bg-orange-100 p-2 rounded transition-colors">
+                        <i data-lucide="menu" class="w-6 h-6"></i>
+                    </button>
+                    <div class="text-2xl font-bold">
+                        <span class="text-orange-500">OK</span>
+                        <span class="text-gray-900"> Ouedkniss</span>
+                    </div>
+                </div>
+                <div class="flex-1 max-w-lg hidden md:block">
+                    <div class="flex items-center border border-gray-300 rounded-lg bg-gray-100 px-4">
+                        <input type="text" placeholder="Votre recherche ici" class="flex-1 py-2 bg-transparent focus:outline-none text-gray-900 placeholder-gray-500">
+                        <i data-lucide="search" class="w-5 h-5 text-orange-500"></i>
+                    </div>
+                </div>
+                <div class="flex items-center gap-2">
+                    <button class="p-2 hover:bg-gray-100 rounded">
+                        <i data-lucide="shopping-cart" class="w-5 h-5"></i>
+                    </button>
+                    <button class="p-2 hover:bg-gray-100 rounded">
+                        <i data-lucide="user" class="w-5 h-5"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="bg-gray-50 min-h-screen">
+        <div class="max-w-7xl mx-auto px-4 py-6">
+            <!-- Bouton retour -->
+            <a href="../index.html">
+                <button class="mb-4 px-4 py-2 hover:bg-gray-100 rounded flex items-center gap-2">
+                    <i data-lucide="arrow-left" class="w-4 h-4"></i>
+                    Retour
+                </button>
+            </a>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                <!-- Colonne principale - Images et description -->
+                <div class="lg:col-span-2">
+                    <!-- Image principale -->
+                    <div class="bg-white rounded-lg border border-gray-200 overflow-hidden mb-6">
+                        <div class="relative h-96 bg-gray-100">
+                            <img src="../public/modern-city-apartment.png" alt="Apartment F2" class="w-full h-full object-cover" onerror="this.src='../public/placeholder.jpg'">
+                            <div class="absolute top-4 left-4 bg-orange-500 text-white px-3 py-1 rounded text-sm font-semibold">
+                                Featured
+                            </div>
+                            <button class="absolute top-4 right-4 bg-white rounded-full p-3 shadow-lg hover:bg-gray-100 transition-colors">
+                                <i data-lucide="heart" class="w-5 h-5 text-gray-500"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Description -->
+                    <div class="bg-white rounded-lg border border-gray-200 p-6 mb-6">
+                        <h2 class="text-2xl font-bold text-gray-900 mb-4">Description</h2>
+                        <p class="text-gray-600 leading-relaxed">
+                            Magnifique appartement F2 situé dans un emplacement privilégié à Alger. Appartement moderne et bien entretenu avec toutes les commodités nécessaires. Idéal pour une famille ou un couple.
+                        </p>
+                    </div>
+
+                    <!-- Détails -->
+                    <div class="bg-white rounded-lg border border-gray-200 p-6">
+                        <h2 class="text-2xl font-bold text-gray-900 mb-4">Détails</h2>
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <p class="text-sm text-gray-500 mb-1">Pièces</p>
+                                <p class="font-semibold">2 pièces</p>
+                            </div>
+                            <div>
+                                <p class="text-sm text-gray-500 mb-1">Surface</p>
+                                <p class="font-semibold">65 m²</p>
+                            </div>
+                            <div>
+                                <p class="text-sm text-gray-500 mb-1">Étage</p>
+                                <p class="font-semibold">3ème étage</p>
+                            </div>
+                            <div>
+                                <p class="text-sm text-gray-500 mb-1">Meublé</p>
+                                <p class="font-semibold">Meublé</p>
+                            </div>
+                            <div class="col-span-2">
+                                <p class="text-sm text-gray-500 mb-1">Disponibilité</p>
+                                <p class="font-semibold">Immédiatement</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Colonne latérale - Prix et contact -->
+                <div class="lg:col-span-1">
+                    <div class="bg-white rounded-lg border border-gray-200 p-6 sticky top-4">
+                        <!-- Prix -->
+                        <div class="mb-6">
+                            <p class="text-3xl font-bold text-orange-500 mb-2">12,000 DA</p>
+                            <h1 class="text-xl font-bold text-gray-900 mb-4">Apartment F2 in Prime Location</h1>
+                            <div class="flex items-center gap-2 text-gray-600 mb-4">
+                                <i data-lucide="map-pin" class="w-4 h-4"></i>
+                                <span>Algiers</span>
+                            </div>
+                            <div class="flex items-center gap-2 text-sm text-gray-500">
+                                <i data-lucide="calendar" class="w-4 h-4"></i>
+                                <span>Il y a 2 jours</span>
+                            </div>
+                        </div>
+
+                        <!-- Boutons d'action -->
+                        <div class="space-y-3 mb-6">
+                            <button class="w-full bg-orange-500 text-white py-3 rounded-lg hover:bg-orange-600 transition-colors flex items-center justify-center gap-2">
+                                <i data-lucide="phone" class="w-5 h-5"></i>
+                                +213 555 123 456
+                            </button>
+                            <button class="w-full border border-gray-300 py-3 rounded-lg hover:bg-gray-100 transition-colors flex items-center justify-center gap-2">
+                                <i data-lucide="share-2" class="w-5 h-5"></i>
+                                Partager
+                            </button>
+                        </div>
+
+                        <!-- Informations vendeur -->
+                        <div class="border-t border-gray-200 pt-6">
+                            <div class="flex items-center gap-3 mb-4">
+                                <div class="w-12 h-12 rounded-full bg-gray-200 flex items-center justify-center">
+                                    <i data-lucide="user" class="w-6 h-6 text-gray-500"></i>
+                                </div>
+                                <div>
+                                    <p class="font-semibold">Ahmed Benali</p>
+                                    <p class="text-xs text-green-600">✓ Vérifié</p>
+                                </div>
+                            </div>
+                            <button class="w-full border border-gray-300 py-2 rounded-lg hover:bg-gray-100 transition-colors">
+                                Voir le profil
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h3 class="font-bold text-lg mb-4">About Us</h3>
+                    <p class="text-sm text-gray-400">
+                        Your trusted marketplace for buying and selling locally in Morocco
+                    </p>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Categories</h3>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-white transition">Real Estate</a></li>
+                        <li><a href="#" class="hover:text-white transition">Automobiles</a></li>
+                        <li><a href="#" class="hover:text-white transition">Electronics</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Support</h3>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-white transition">Help Center</a></li>
+                        <li><a href="#" class="hover:text-white transition">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Follow Us</h3>
+                    <div class="flex gap-4">
+                        <a href="#" class="text-gray-400 hover:text-white">Facebook</a>
+                        <a href="#" class="text-gray-400 hover:text-white">Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center text-sm text-gray-400">
+                <p>&copy; 2025 Ouedkniss. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Initialiser les icônes Lucide
+        lucide.createIcons();
+    </script>
+</body>
+</html>
+
